@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-27T19:45:45.526016+00:00",
+  "last_updated": "2026-11-28T18:36:39.108852+00:00",
   "fcst_start_lw": "2026-09-30",
   "last_actual_quarter": "2026-09-30",
   "fcst_end": "2029-09-30",
-  "treasury_asof_date": "2026-11-25",
+  "treasury_asof_date": "2026-11-27",
   "fed_funds_effective": 3.88,
   "unemployment_rate": 4.1,
   "core_pce_yoy": 3.26,

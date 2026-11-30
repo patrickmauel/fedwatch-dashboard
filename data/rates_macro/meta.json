@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-11-29T18:58:15.973719+00:00",
+  "last_updated": "2026-11-30T23:50:47.276524+00:00",
   "fcst_start_lw": "2026-09-30",
   "last_actual_quarter": "2026-09-30",
   "fcst_end": "2029-09-30",
-  "treasury_asof_date": "2026-11-27",
+  "treasury_asof_date": "2026-11-30",
   "fed_funds_effective": 3.88,
   "unemployment_rate": 4.1,
   "core_pce_yoy": 3.26,
   "core_cpi_yoy": 2.87,
-  "ff_model_median_1yr": 3.23,
+  "ff_model_median_1yr": 3.2,
   "outsized_release_count": 0,
   "num_fomc_grid_rows": 17
 }

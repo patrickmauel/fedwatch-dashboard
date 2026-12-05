@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-04T19:30:51.813496+00:00",
+  "last_updated": "2026-12-05T19:01:31.703378+00:00",
   "data_asof": "2026-12-03",
   "shiller_asof": "2026-09-01",
   "earnings_yield": 3.99,
   "cape_yield": 2.57,
   "dividend_yield": 1.11,
-  "treasury_10y": 5.07,
+  "treasury_10y": 5.08,
   "baa_yield": 6.6,
   "earnings_yield_vs_baa": -2.61,
   "implied_earnings_growth": 5.0,

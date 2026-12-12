@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-11T04:01:21.859631+00:00",
-  "hlw_anchor_quarter": "2026-04-01",
-  "fcst_end": "2029-04-01",
-  "us_policy_rate": 3.75,
-  "ea_policy_rate": 2.3,
+  "last_updated": "2026-12-12T03:52:14.192232+00:00",
+  "hlw_anchor_quarter": "2026-07-01",
+  "fcst_end": "2029-07-01",
+  "us_policy_rate": 3.79,
+  "ea_policy_rate": 2.59,
   "ca_policy_rate": 2.31,
-  "eurusd_spot": 1.1614,
-  "cadusd_spot": 0.7207
+  "eurusd_spot": 1.1384,
+  "cadusd_spot": 0.704
 }

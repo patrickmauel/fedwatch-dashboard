@@ -1,7 +1,7 @@
 Category,Series,SeriesID,LatestRelease,LatestValue,PriorValue,Change,Zscore
 Growth,Real GDP (QoQ SAAR %),GDPC1,2026-07-01,4.21,2.20,2.01,0.16486519130673502
-Growth,Retail Sales (MoM %),RSAFS,2026-10-01,0.2,0.8,0.2,-0.08609686592591374
-Growth,Industrial Production (MoM %),INDPRO,2026-10-01,-0.4,0.6,-0.4,-0.29884607224561943
+Growth,Retail Sales (MoM %),RSAFS,2026-11-01,0.0,0.3,0.0,-0.159419676679605
+Growth,Industrial Production (MoM %),INDPRO,2026-11-01,-0.1,-0.4,-0.1,-0.10883208729426078
 Growth,Housing Starts (MoM %),HOUST,2026-10-01,9.9,-7.0,9.9,1.0573093094629828
 Labor,Nonfarm Payrolls (k),PAYEMS,2026-11-01,-6,144,-6,-0.06251733236913991
 Labor,Unemployment Rate (%),UNRATE,2026-11-01,4.00,4.10,-0.10,-0.09076855200450147

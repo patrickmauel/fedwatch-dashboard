@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-28T21:17:12.100212+00:00",
-  "data_asof": "2026-12-23",
+  "last_updated": "2026-12-29T18:24:23.134834+00:00",
+  "data_asof": "2026-12-28",
   "shiller_asof": "2026-09-01",
-  "earnings_yield": 4.01,
-  "cape_yield": 2.58,
+  "earnings_yield": 3.98,
+  "cape_yield": 2.56,
   "dividend_yield": 1.11,
-  "treasury_10y": 5.02,
+  "treasury_10y": 5.04,
   "baa_yield": 6.61,
-  "earnings_yield_vs_baa": -2.6,
-  "implied_earnings_growth": 4.98,
-  "implied_fwd_earnings_yield": 4.2,
-  "curve_bias_extension": 1.62,
-  "curve_bias_trend": 0.33,
-  "curve_bias_asof": "2026-12-23"
+  "earnings_yield_vs_baa": -2.63,
+  "implied_earnings_growth": 5.04,
+  "implied_fwd_earnings_yield": 4.18,
+  "curve_bias_extension": 1.82,
+  "curve_bias_trend": 0.56,
+  "curve_bias_asof": "2026-12-28"
 }
